@@ -119,4 +119,4 @@ These are the workflows we will automate first and which will be run most often.
 === Message icon (envelope) ===
 === My Stuff icon (folder) ===
 
-<h3>Hi There!</h3>
+<h3 onClick="function(){ console.log("hello")}">Test</h3>
