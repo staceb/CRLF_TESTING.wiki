@@ -119,4 +119,5 @@ These are the workflows we will automate first and which will be run most often.
 === Message icon (envelope) ===
 === My Stuff icon (folder) ===
 
->! Spolier Text
+=== Collapse Text class="mw-collapsible mw-collapsed" ===
+Hi there! 
