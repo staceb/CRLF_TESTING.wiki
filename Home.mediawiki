@@ -1,0 +1,120 @@
+== Testing Pages for Developers ==
+=== Testing Guide for Bugfixes ===
+* [https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes Testing Guide for Bugfixes]
+=== Testing Checklist ===
+* [https://github.com/LLK/scratch-www/wiki/Testing-Checklist Testing Checklist]
+
+== Test Process & Automated Testing ==
+* Test Cases in a PR message should be added to the Test Plans
+* The Most Important Workflows automated tests should pass for every PR
+
+=== Automated Tests ===
+==== Locations ====
+==== Conventions ====
+
+== Test Plan ==
+
+Scratch-www does not have all of the back-end behaviour for the later steps in these test cases. Most of that code lives on scratchr2. For example, you should be able to access the log-in fields via scratch-www and you should be able to press the Sign In button, but the actual authentication is handled via scratchr2. For that reason, test cases here focus mainly on interacting with the elements on the homepage and in the navigation bar, and use an incomplete set of steps after that first interaction to verify that the interaction was successful - but they don't cover the full range of behaviour beyond that initial interaction. That behaviour is covered in test plans for scratchr2 and elsewhere.
+
+=== Most Important Workflows/ Test Cases ===
+These are the workflows we will automate first and which will be run most often. The idea is that they won't ever give "false positives", because if the tests are broken they need to be updated immediately, and if the test fails, the new commit should not be checked in.
+* [https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows/ Test Cases]
+
+=== All Test Cases ===
+
+==== Homepage ====
+===== Project Rows =====
+* Welcome to Scratch
+* Scratch News
+* Featured Projects
+* Featured Studios
+* Projects Curated By X
+* Scratch Design Studio
+* Recently Shared Projects
+* What the Community is Remixing
+* What the Community is Loving
+====== Should be able to click a project ======
+====== Should be able to use nav arrows in the row ======
+
+===== Footer Links =====
+* List of links
+====== Should be able to click the link ======
+
+===== Language =====
+* List of languages
+====== Choose a language ======
+
+==== When signed in... ====
+
+===== Create should take you to the editor =====
+====== Should be able to click Share button ======
+** Share should fail if your email is not confirmed, but the button should exist regardless
+* Username in upper left
+
+===== As a mod... =====
+====== Clicking on username in top right should open dropdown menu ======
+* Menu should contain:
+** Profile
+** My Stuff
+** Account Settings
+** Sign Out
+====== Discuss should take you to the Forums > Reports ======
+* Discuss Scratch
+** Reports (if you made it to the right page, this link should exist to click)
+
+===== As a New Scratcher... =====
+====== Clicking on username in top right should open dropdown menu ======
+* Menu should contain:
+** Profile
+** My Stuff
+** Account Settings
+** Sign Out
+====== Profile ======
+====== My Stuff ======
+====== Account Settings ======
+====== Sign Out ======
+
+====== Discuss should take you to the Forums > New Topic Button ======
+* New Scratchers (if you made it to the right page, this link should exist to click)
+** New Topic button should exist
+
+===== As a Scratcher... =====
+====== Clicking on username in top right should open dropdown menu ======
+* Menu should contain:
+** Profile
+** My Stuff
+** Account Settings
+** Sign Out
+====== Profile ======
+====== My Stuff ======
+====== Account Settings ======
+====== Sign Out ======
+
+====== Discuss should take you to the Forums > New Topic Button ======
+* New Scratchers (if you made it to the right page, this link should exist to click)
+** New Topic button should exist
+
+==== When signed out... ====
+===== Join Scratch should open a dialogue box and allow you to register a new account =====
+===== Sign In should open a dropdown menu and allow you to log in to Scratch =====
+
+===== Create should take you to the editor =====
+* Sign In in upper right
+* Tips Window opens
+
+===== Discuss should take you to the Forums =====
+* Discuss Scratch
+** Discussion Home
+** Scratch
+====== Welcome to Scratch > New Scratchers > No button ======
+* Announcements
+* New Scratchers (if you made it to the right page, this link should exist to click)
+** New Topic button should not exist
+
+==== Explore should take you to the Explore page ====
+
+=== About link ===
+=== Help link ===
+=== Search bar ===
+=== Message icon (envelope) ===
+=== My Stuff icon (folder) ===
